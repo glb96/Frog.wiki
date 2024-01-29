@@ -1,0 +1,17 @@
+.. _how_to_install_frog_page:
+
+====================
+How to Install Frog?
+====================
+
+Rajouter quelques choses? Je crois que le menu est assez explicite?
+
+
+.. toctree::
+   :maxdepth: 2
+ 
+   ./installation
+   ./frog_on_gitlab
+   ./numerical_notes_and_requirements
+
+    
